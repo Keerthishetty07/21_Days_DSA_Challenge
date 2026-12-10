@@ -1,2 +1,29 @@
-# 21_Days_DSA_Challenge
-A 21-day Data Structures and Algorithms challenge focused on improving problem-solving skills through daily coding practice. This repository contains Java solutions, approaches, logic explanations, and key learnings for each problem.
+# 🚀 21 Days DSA Challenge
+
+Welcome to my **21 Days DSA Challenge!**
+
+This repository documents my journey of learning and practising Data Structures and Algorithms using Java.
+
+## 🎯 Goals
+- Improve problem-solving skills.
+- Strengthen DSA fundamentals.
+- Practise coding consistently.
+- Understand the logic behind every solution.
+
+## 📅 Daily Progress
+
+| Day | Problems | Status |
+|---|---|---|
+| Day 01 | Reverse Integer, Palindrome Number | Completed |
+| Day 02 | Coming Soon | Pending |
+| Day 03–21 | Coming Soon | Pending |
+
+## 💻 Language
+Java
+
+## 📌 Platform
+LeetCode
+
+**One problem at a time. One day at a time.**
+
+Let's Code, Learn and Grow! 🚀
